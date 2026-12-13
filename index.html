@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pokémon Prismfall — Web Playtest Edition</title>
+    <title>Pokémon Prismfall — Act I Playtest Edition (Ch. 0–5)</title>
     <style>
       :root {
         --bg: #080c17;
@@ -187,7 +187,7 @@
         display: none;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-CniRGWJH.js"></script>
+    <script type="module" crossorigin src="./assets/index-DnVRVFjW.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CigMHUAj.css">
   </head>
   <body>
@@ -201,6 +201,7 @@
     </script>
 
     <div id="pf-hud">
+      <span style="background:linear-gradient(135deg,rgba(245,196,81,0.22),rgba(56,189,248,0.18));border:1px solid rgba(245,196,81,0.5);color:#f5c451;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:0.3px;">⚡ Act I Playtest (Ch. 0–5)</span>
       <button id="btn-controls" title="Controls & Save Info">⌨️ Controls</button>
       <button id="btn-export-save" title="Download Game.rxdata backup">💾 Export Save</button>
       <button id="btn-import-save" title="Restore a .rxdata save file">📂 Import Save</button>
@@ -209,7 +210,7 @@
     </div>
 
     <div id="pf-controls-modal">
-      <h3>Pokémon Prismfall — Web Controls</h3>
+      <h3>Pokémon Prismfall — Act I Controls</h3>
       <table>
         <tr><td>Arrow Keys</td><td>Move / Navigate Menus</td></tr>
         <tr><td>Z / Enter</td><td>Confirm / Interact / Talk</td></tr>
@@ -219,14 +220,15 @@
         <tr><td>F2 / F4</td><td>Quick Save State / Load State</td></tr>
       </table>
       <div class="tip">
-        <strong>Browser Cache Saves:</strong> Saving in-game (<strong>X → Save</strong>) automatically persists your <code>Game.rxdata</code> to your browser's local IndexedDB cache! Use <strong>Export Save</strong> anytime to back up or move your save to desktop.
+        <strong>Browser Cache Saves:</strong> Saving in-game (<strong>X → Save</strong>) automatically persists your <code>Game.rxdata</code> to your browser's local IndexedDB cache! Use <strong>Export Save</strong> anytime to back up your Act I progress for when Act II launches.
       </div>
     </div>
 
     <div id="spinner-target">
       <div id="pf-splash">
+        <div style="display:inline-block;background:rgba(245,196,81,0.16);border:1px solid rgba(245,196,81,0.5);color:#f5c451;border-radius:999px;padding:4px 12px;font-size:11.5px;font-weight:800;letter-spacing:0.4px;text-transform:uppercase;">⚡ Act I Playtest Edition · Ch. 0–5 · Fast Load!</div>
         <h1>Pokémon Prismfall</h1>
-        <p>Full Web Playtest Edition · Progress saves automatically in your browser cache (IndexedDB). First visit caches the game archive once (~407 MB) so future loads are instant.</p>
+        <p>Act I Playtest Edition (Ferrow Harbor → Saltmere → Briarwick → Ebbmouth → Lumen City Gala/Shatter + Kaito's Proving Dojos). Slimmed 3.1× to ~132 MB (2 chunks) and cached in your browser after first load!</p>
         <div id="pf-status">Initializing WebAssembly engine...</div>
         <div id="progressbar-target"></div>
         <button id="user-activation-prompt">▶ Click or Tap to Play (Enable Audio)</button>
