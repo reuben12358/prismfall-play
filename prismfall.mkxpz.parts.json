@@ -1,8 +1,10 @@
 {
   "parts": [
     "prismfall.mkxpz.part00",
-    "prismfall.mkxpz.part01"
+    "prismfall.mkxpz.part01",
+    "prismfall.mkxpz.part02",
+    "prismfall.mkxpz.part03"
   ],
-  "totalSize": 132571945,
-  "sha": "218e3d11e883b836"
+  "totalSize": 310580904,
+  "sha": "26788536798c7102"
 }
